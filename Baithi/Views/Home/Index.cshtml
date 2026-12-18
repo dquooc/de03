@@ -1,5 +1,7 @@
 ﻿<h1>Bai thi DH52301641 - ASP.NET MVC</h1>
 <h2>Demo GitHub CI/CD</h2>
+<h2>Xin chao</h2>
+
 @using MySqlConnector
 
 @if (Environment.GetEnvironmentVariable("DB_HOST") != null)
@@ -11,9 +13,7 @@
     using var cmd = new MySqlCommand("SELECT * FROM user", conn);
     using var rd = cmd.ExecuteReader();
 
-   
-     <h2>Xin chao</h2>
-     <h2>Danh sach User</h2>
+    <h2>Danh sach User</h2>
     <table border="1" cellpadding="10">
         <tr><th>ID</th><th>Name</th></tr>
         @while (rd.Read())
