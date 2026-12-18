@@ -1,0 +1,18 @@
+services:
+  web:
+    image: dquooc/de03:v1
+    ports:
+      - "8080:8080"
+    depends_on:
+      - db
+
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: "123456"
+      MYSQL_DATABASE: qluser
+    volumes:
+      - dbdata:/var/lib/mysql
+
+volumes:
+  dbdata:
